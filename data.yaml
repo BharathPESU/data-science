@@ -1,0 +1,10 @@
+path: '/home/bharath/Desktop/projects/data-science/datasets'
+train: images/train
+val: images/val
+
+
+#classes
+names:
+  0: negative
+  1: positive
+
